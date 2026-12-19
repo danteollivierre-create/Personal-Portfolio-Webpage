@@ -6,6 +6,7 @@
   <title>Dante Ollivierre | Personal Website</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
 </head>
 
 <body>
@@ -16,6 +17,9 @@
       <li><a href="about.html">About</a></li>
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="contact.html">Contact</a></li>
+      <li><button id="lightModeButton" type="button" name="lightMode">Light Mode</button></li>
+    
+      
     </ul>
   </nav>
 
@@ -28,6 +32,7 @@
         <p> I have created this website to showcase my interests, talents, and share a little bit 
           about myself to anyone who may want to know. 
         </p>
+        <p id="clock"></p>
         <a class="btn" href="about.html">About Me</a>
       </div>
       <div class="hex-glow">
@@ -87,6 +92,8 @@
       <h2> Want to get in touch?</h2>
       <p><a class="btn" href="contact.html">Contact Me For More Information</a></p>
     </section>
+
+    <button id="backToTop" onclick="scrollToTop()">Back to the Top ↑</button>
   </main>
 
 
