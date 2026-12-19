@@ -54,6 +54,8 @@ if(hour < 12){
 alert(message);
 
 
+
+//running clock thing
 window.onload = function(){
 const clock = document.getElementById("clock");
 
@@ -74,3 +76,23 @@ runningClock();
 setInterval(runningClock, 1000);
 
 };
+
+
+//hide content button
+function toggleHideContent() {
+
+    let content = document.getElementById("hobbiesContent");
+    let button = document.getElementById("toggleButton");
+
+    if (content.style.display === "none") {
+
+        content.style.display = "block";
+        button.textContent = "Hide Hobbies";
+
+    } else {
+
+        content.style.display = "none";
+        button.textContent = "Show Hobbies";
+
+    }
+}
