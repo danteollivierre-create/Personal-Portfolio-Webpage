@@ -95,4 +95,12 @@ function toggleHideContent() {
         button.textContent = "Show Hobbies";
 
     }
-}
+};
+
+//go to the top button 
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+};

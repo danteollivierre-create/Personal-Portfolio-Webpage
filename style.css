@@ -99,7 +99,7 @@ img:hover {
     box-shadow: 0 0 20px var(--cyan);
 }
 
-#toggleButton{
+#toggleButton,#backToTop{
     display: inline-block;
     padding: 12px 30px;
     background-color: var(--cyan);
