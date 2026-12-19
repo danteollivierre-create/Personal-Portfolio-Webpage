@@ -6,6 +6,30 @@ It showcases my background and skills along with interests and projects. Contact
 
 The website got redesigned to make it cleaner and more modern. The layout is more organized now. Navigation works better and the colors have been updated along with the typography and spacing. I think the responsiveness part was important too so it looks good on phones and tablets. It seems like everything was done to improve how the site feels to use. Some of the updates are easy to notice right away.
 
+The five javaScript features implemented:
+
+1. Light/Dark Mode Switching
+
+With this feature, site visitors can choose to use either light or dark themes. The design of the web page changes according to the mode chosen using JavaScript code.
+
+2. Live Digital Clock
+
+A digital clock shows the current time on the main page. The time displayed is automatically updated with the help of JavaScript code.
+
+3. Show/Hide Content
+
+With the help of this feature, visitors can click on a button to display or hide some sections of content. This will ensure that the website looks neat and not cluttered.
+
+4. Back to Top Button
+
+Visitors can go to the top of the page with the help of the back to top button using smooth scrolling.
+
+5. Form Validation
+
+   
+
+Before submitting the form, JavaScript validates the information provided in form fields. An alert message is shown if some mandatory fields are left blank.
+
 The technologies used were:
 HTML5
 CSS
@@ -21,6 +45,10 @@ Instructions for Viewing the Website
 2. Open the project folder.
 3. Open 'index.html' in any modern web browser.
 4. Alternatively, visit the deployed website link if available.
+
+
+GITHUB LINK: https://github.com/danteollivierre-create/Personal-Portfolio-Webpage.git
+
 
 Responsive Design Approach The website uses a responsive design approach to provide an optimal viewing experience across different devices. CSS media queries, flexible layouts, relative sizing, and responsive images were implemented to ensure content adapts smoothly to various screen sizes. Navigation and page elements automatically adjust to improve readability and usability on desktops, tablets, and smartphones.
 
